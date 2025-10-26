@@ -1,0 +1,18 @@
+{
+  "@@locale": "en",
+  "todolist": "To Do List",
+  "login": "LogIn",
+  "modedark": "Dark Mode",
+  "language": "Language",
+  "addnewtask": "Add New Task",
+  "enterthetitle": "Enter The Title",
+  "enterthedis": "Enter Ehe Discrebtion",
+  "edittask": "Edit Task",
+  "enteredittitle": "Enter Edit Title",
+  "entereditdis": "Enter Edit Discrebtion",
+  "select": "Select Date",
+  "save": "Save Changed",
+  "sumbet": "Sumbet",
+  "delet": "Delet",
+  "logout": "LogOut"
+}

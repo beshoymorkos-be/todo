@@ -4,7 +4,7 @@ import 'package:todo/task_tab/add_text.dart';
 import 'package:todo/task_tab/task.dart';
 
 class HomeScreen extends StatefulWidget {
-  static const String routeName = '/';
+  static const String routeName = 'Home';
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -23,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
         body: tabs[currentindex],
         bottomNavigationBar: Theme(
-            data: ThemeData(),
+            data:Theme.of(context),
             child: BottomAppBar(
               shape: CircularNotchedRectangle(),
               notchMargin: 10,

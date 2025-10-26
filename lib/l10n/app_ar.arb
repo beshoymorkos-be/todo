@@ -1,0 +1,18 @@
+{
+  "@@locale": "ar",
+  "todolist": "قائمة المهام",
+  "login": "تسجيل الدخول",
+  "modedark": "الوضع الليلي",
+  "language": "اللغة",
+  "addnewtask": "اضافة مهمة جديدة",
+  "enterthetitle": "اكتب عنوان المهمة",
+  "enterthedis": "اكتب وصف المهمة",
+  "edittask": "تعديل المهمة",
+  "enteredittitle": "تعديل العنوان",
+  "entereditdis": "تعديل الوصف",
+  "select": "الوقت",
+  "save": "حفظ التغيرات",
+  "sumbet": "تسجيل",
+  "delet": "حذف",
+  "logout": "تسجيل الخروج"
+}
